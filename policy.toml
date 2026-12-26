@@ -1,0 +1,20 @@
+# Synthetic training tenant
+personal = ["Entra ID"]
+shared = ["approved functional identity"]
+refresh = ["approved functional identity", "Entra ID"]
+reporting_layer = "ACCESS"
+technical_layer = "ETL"
+permission_changes = "Only an authorized administrator can approve and grant access."
+
+[DEV]
+warehouse = "DEV_WH"
+database = "DEV_DB"
+role = "DEV_READER"
+[QA]
+warehouse = "QA_WH"
+database = "QA_DB"
+role = "QA_READER"
+[PROD]
+warehouse = "PROD_WH"
+database = "PROD_DB"
+role = "PROD_READER"
